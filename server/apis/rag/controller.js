@@ -181,9 +181,9 @@ Another important Instruction: If they ask anything about any designation of the
 FINAL ANSWER:
 `;
 
-        // ⚡ 4. Call Gemini API (using valid gemini-1.5-flash model)
+        // ⚡ 4. Call Gemini API
         const geminiRes = await axios.post(
-            `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${GEMINI_API_KEY}`,
+            `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${GEMINI_API_KEY}`,
             {
                 contents: [
                     {
