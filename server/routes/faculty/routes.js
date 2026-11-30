@@ -1,8 +1,9 @@
 const express = require("express");
 const router = express.Router();
 const facultyController = require("../../apis/faculty/controller");
+const auth = require("../../middleware/auth/middleware");
 
-// Auth & Creation
+// Auth
 router.post("/signup", facultyController.signup);
 router.post("/login", facultyController.login);
 
